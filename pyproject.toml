@@ -1,0 +1,16 @@
+[project]
+name = "bits-carpool"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Swastik Goyal", email = "swastik.goyal11@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "django>=6.1.4",
+]
+
+[project.scripts]
+bits-carpool = "bits_carpool:main"
+
